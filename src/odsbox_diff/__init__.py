@@ -1,6 +1,6 @@
 """odsbox-diff: compare two ASAM ODS hierarchy instances."""
 
-__version__ = "1.2.1"
+__version__ = "1.2.2"
 
 from .api import (
     collect_to_file,

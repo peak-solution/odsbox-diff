@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.2 (2026-12-30)
+
+### Bug Fixes
+
+- **deps**: Update vulnerable locked packages
+  ([#29](https://github.com/peak-solution/odsbox-diff/pull/29),
+  [`e1c5449`](https://github.com/peak-solution/odsbox-diff/commit/e1c544931fd05248e131bb5b07fe8219a35f90af))
+
+
 ## v1.2.1 (2026-10-12)
 
 ### Bug Fixes
